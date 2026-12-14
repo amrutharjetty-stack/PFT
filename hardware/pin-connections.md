@@ -76,9 +76,4 @@ This document outlines the pin assignments between the Arduino Uno and the elect
 | 5V | Sensor and compatible module power |
 | GND | Common ground |
 
-## Notes
 
-- Confirm the OLED module's voltage requirements before connecting its power.
-- Use a suitable current-limiting resistor with the LED.
-- Verify all connections against the actual physical circuit.
-- Update this document whenever a hardware connection changes.
