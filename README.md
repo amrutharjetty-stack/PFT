@@ -67,6 +67,7 @@ The project is being developed incrementally, with a focus on reliable repetitio
 - Test and optimize all three operating pages.
 - Improve hardware reliability.
 - Document prototype testing and results.
+- Design the actual housing for the prototype and test. 
 
 ## Project Documentation
 
